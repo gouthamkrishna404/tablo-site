@@ -8,7 +8,7 @@
   </head>
   <body>
     <main>
-      <p class="meta">TABLO · PRIVACY POLICY · UPDATED 9 DECEMBER 2026</p>
+      <p class="meta">TABLO · PRIVACY POLICY · UPDATED 11 DECEMBER 2026</p>
       <h1>Your money stays on your phone</h1>
       <p>
         Tablo tracks what you spend and splits what you share. It's made by Zenzazoo, an independent
@@ -41,14 +41,32 @@
         Everyone in a shared event can see that event's contents. Your other expenses never leave
         your phone. People can also join a shared event as a guest without an email.
       </p>
+      <p>
+        The server also counts how many bills you read with Gemini each day (see below), so the free
+        service lasts for everyone. Only today's count is kept.
+      </p>
 
       <h2>Features that use other services</h2>
       <ul>
         <li>
-          <b>Reading a bill.</b> Photographing a paper bill uses Google's document scanner, and
-          reading prices uses Google's ML Kit text recognition. Both run on your phone; the photo
-          isn't uploaded. Google's ML Kit may send Google anonymous diagnostic and usage information
-          about the feature, as described in Google's ML Kit terms.
+          <b>Reading a bill on your phone.</b> Photographing a paper bill uses Google's document
+          scanner, and reading the text uses Google's ML Kit text recognition. Both run on your
+          phone. Google's ML Kit may send Google anonymous diagnostic and usage information about
+          the feature, as described in Google's ML Kit terms.
+        </li>
+        <li>
+          <b>Reading a bill with Gemini.</b> Only if you choose it: the first time you read a bill,
+          Tablo asks, and <b>Profile → Privacy → Read bills with Gemini</b> turns it on or off. When
+          it's on, Tablo sends the bill's text, with phone numbers, emails, GSTINs, PIN codes and
+          bill and order numbers taken out first, and its pictures (the photo or screenshots; for a
+          PDF with its own text, the text only) to Tablo's server, which passes them to Google's
+          Gemini API to find the items, taxes and totals, and sends the result back to your phone.
+          Tablo's server doesn't store or log the bill. Tablo uses Gemini's free tier: under
+          <a href="https://ai.google.dev/gemini-api/terms">Google's terms</a> for it, Google may
+          keep what it's sent and have people review it to improve its services, so don't read a
+          bill you wouldn't want seen. Without an account, reading with Gemini signs you in as a
+          guest (no email) so the server can count your reads. When it's off, or there's no
+          connection, bills are read on your phone only.
         </li>
         <li>
           <b>Saying an expense.</b> "Say it" uses your phone's speech recognition. Depending on your
